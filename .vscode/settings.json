@@ -1,0 +1,11 @@
+{
+    "dotnet.defaultSolution": "aoc26.slnx",
+    "files.exclude": {
+        "**/.vscode": true,
+        "**/bin": true,
+        "**/obj": true
+    },
+    "chat.disableAIFeatures": true,
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": true
+}
