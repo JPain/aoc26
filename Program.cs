@@ -1,1 +1,9 @@
-﻿Console.WriteLine("Hello, World!");
+﻿var daySelected = "1";
+
+var input = File.ReadAllLines($"../../../Inputs/day0{daySelected}.txt");
+var result = Day01.Part1(input);
+Console.WriteLine(result);
+
+
+
+
