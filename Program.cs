@@ -1,7 +1,7 @@
-﻿var daySelected = "1";
+﻿var input = File.ReadAllLines($"../../../Inputs/day{"02"}{""}.txt");
 
-var input = File.ReadAllLines($"../../../Inputs/day0{daySelected}.txt");
-var result = Day01.Part2(input);
+var result = Day02.Part1(input[0]);
+
 Console.WriteLine(result);
 
 
