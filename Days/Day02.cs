@@ -1,3 +1,5 @@
+using System.Text;
+
 static class Day02
 {
     public static string Part1(string input)
@@ -18,7 +20,16 @@ static class Day02
 
     public static string Part2(string input)
     {
-        throw new NotImplementedException();
+        var counts = input.CountBy(i => i).ToDictionary();
+        
+        var compiledProgram = new StringBuilder();
+        
+        foreach (var character in "rvbgyo")
+        {
+            if (counts.ContainsKey(character)) compiledProgram.Append(character, counts[character]);
+        }
+
+        return Part1(compiledProgram.ToString());
     }
 
 }
