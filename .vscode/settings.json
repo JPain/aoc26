@@ -1,5 +1,4 @@
 {
-    "dotnet.defaultSolution": "aoc26.slnx",
     "files.exclude": {
         "**/.vscode": true,
         "**/bin": true,
