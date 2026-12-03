@@ -5,6 +5,17 @@
         "**/obj": true
     },
     "chat.disableAIFeatures": true,
-    "editor.formatOnSave": true,
-    "editor.formatOnPaste": true
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": true,
+    "editor.formatOnType": false,
+    "editor.trimAutoWhitespace": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.smoothScrolling": true,
+    "editor.minimap.enabled": false,
+    "workbench.shadows": false,
+    "window.density.editorTabHeight": "default",
+    "telemetry.feedback.enabled": false,
+    "files.insertFinalNewline": true,
+    "git.detectWorktrees": false
 }
